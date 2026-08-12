@@ -3,6 +3,7 @@
 CLI application that talks to the GitHub API and shows trending repositories.
 
 Project repository: <https://github.com/Arian0rn/GitHub-Trending-CLI>
+Project roadmap: <https://roadmap.sh/projects/github-trending-cli>
 
 ## Requirements
 
